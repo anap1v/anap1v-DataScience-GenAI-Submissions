@@ -29,11 +29,6 @@ The project will cover:
 - Model evaluation and comparison
 - Business interpretation and industry impact
 
-## Learning Objectives
 
-- Develop practical Python and data science skills.
-- Apply machine learning techniques to a real-world financial services problem.
-- Evaluate the strengths and limitations of different predictive models.
-- Understand how AI can transform financial product sales and the roles of people working in banking.
 
 
